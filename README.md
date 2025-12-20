@@ -1,4 +1,4 @@
-# CookRep 인프라 (Terraform)
+# MungTrainer 인프라 (Terraform)
 
 이 저장소는 AWS 인프라를 Terraform으로 관리하는 간단한 구성 예시입니다. 로컬에 두 개의 주요 폴더(`state/`와 `work/`)가 있으며, 각 폴더에 Terraform 구성과 상태 파일이 존재합니다.
 

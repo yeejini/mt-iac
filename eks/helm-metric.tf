@@ -10,8 +10,7 @@ resource "helm_release" "metrics_server" {
   ]
     depends_on = [
     kubernetes_service_account.alb,
-    aws_iam_role.alb_controller,
-    kubernetes_config_map.aws_auth
-  ]
+    aws_iam_role.alb_controller
+      ]
 }
 

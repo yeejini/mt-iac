@@ -1,5 +1,5 @@
 resource "aws_ebs_volume" "mt_db_volume" {
-  availability_zone = "ap-northeast-2c"
+  availability_zone = "ap-northeast-2a"
   size              = 30
   type              = "gp3"
   tags = {

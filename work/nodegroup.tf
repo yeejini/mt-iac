@@ -37,4 +37,6 @@ resource "aws_eks_node_group" "mt_nodegroup" {
   }
 
   instance_types = ["t3.medium"]
+
+
 }

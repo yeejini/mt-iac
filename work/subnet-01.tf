@@ -1,19 +1,3 @@
-##############################
-# Subnets
-##############################
-# Public Subnet (Frontend)
-# resource "aws_subnet" "cookrep-public-subnet-a" {
-#   vpc_id                  = aws_vpc.cookrep-vpc.id
-#   cidr_block              = "10.0.3.0/24"
-#   availability_zone       = "ap-northeast-2a"
-#   map_public_ip_on_launch = true
-
-#   tags = {
-#     Name = "cookrep-public-subnet-a"
-#   }
-# }
-
-
 
 #########################
 # 2. 서브넷
@@ -32,3 +16,17 @@ resource "aws_subnet" "mt-public-subnet-2a" {
   }
 }
 
+
+##############################
+# MySQL Private Subnet
+##############################
+
+resource "aws_subnet" "mt-db-private-subnet-2a" {
+  vpc_id            = aws_vpc.mt-vpc.id
+  cidr_block        = "10.0.30.0/24"  # 기존 10.0.10.0/24, 10.0.20.0/24와 겹치지 않게
+  availability_zone = "ap-northeast-2a"
+
+  tags = {
+    Name                             = "mt-db-private-subnet-2a"
+  }
+}

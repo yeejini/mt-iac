@@ -28,10 +28,10 @@ terraform {
 ############################
 provider "aws" {
   region = "ap-northeast-2"
-  profile = "cluster-admin"
+  # profile = "cluster-admin"
 
   assume_role {
-    role_arn = data.aws_iam_role.cluster_admin.arn
+    role_arn = data.terraform_remote_state.base.outputs.cluster_admin_role_arn
   }
 }
 
